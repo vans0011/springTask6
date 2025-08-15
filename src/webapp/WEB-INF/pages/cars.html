@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" >
+    <title>HHHH</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+</head>
+<body>
+
+    <div>
+    <table>
+        <tr>
+            <th>Model</th>
+            <th>Age</th>
+            <th>Power Horse</th>
+        </tr>
+        <tr th:each="Car : ${Car}">
+            <td th:text="${Car.model}"></td>
+            <td th:text="${Car.age}"></td>
+            <td th:text="${Car.horsePower}"></td>
+        </tr>
+        </table>
+    </div>
+</body>
+</html>
